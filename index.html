@@ -2,12 +2,296 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amicale des élèves | Source des Sciences</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amicale des élèves | Source des Sciences</title>
+
+<style>
+:root {
+  --green: #16834b;
+  --dark: #101b16;
+  --light: #f5f8f5;
+  --white: #ffffff;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+}
+header {
+  background: var(--white);
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  box-shadow: 0 2px 12px #0000000c;
+}
+.logo {
+  font-size: 19px;
+  font-weight: bold;
+  color: var(--green);
+}
+.logo span {
+  display: block;
+  color: var(--dark);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+nav a {
+  color: var(--dark);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+nav a:hover { color: var(--green); }
+
+.hero {
+  padding: 95px 8%;
+  background: linear-gradient(120deg, #10251a, #16834b);
+  color: white;
+}
+.hero small {
+  color: #c7f2d6;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+.hero h1 {
+  font-size: clamp(35px, 6vw, 62px);
+  line-height: 1.15;
+  max-width: 750px;
+  margin: 18px 0;
+}
+.hero p {
+  max-width: 580px;
+  color: #e1eee5;
+  margin-bottom: 30px;
+}
+.btn {
+  display: inline-block;
+  background: white;
+  color: var(--green);
+  padding: 13px 24px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+section {
+  padding: 65px 8%;
+}
+.section-title {
+  margin-bottom: 30px;
+}
+.section-title small {
+  color: var(--green);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.section-title h2 {
+  font-size: 30px;
+  margin-top: 5px;
+}
+.section-title p { color: #66736b; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 27px;
+  border-radius: 12px;
+  border: 1px solid #e7eee8;
+  transition: 0.2s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px #10251a12;
+}
+.card .symbol {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+.card h3 { margin-bottom: 8px; }
+.card p { color: #69766e; font-size: 14px; }
+
+.about {
+  background: #eaf3ec;
+}
+.tournament {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+}
+.tournament p {
+  color: #c7d5cb;
+  max-width: 600px;
+  margin: 12px auto 25px;
+}
+.tournament .btn {
+  background: var(--green);
+  color: white;
+}
+footer {
+  background: #0b130e;
+  color: white;
+  padding: 35px 8%;
+  text-align: center;
+}
+footer p {
+  color: #b8c5bc;
+  font-size: 13px;
+}
+@media(max-width:650px) {
+  header { justify-content: center; }
+  nav { justify-content: center; gap: 12px; }
+  nav a { font-size: 12px; }
+  .hero { padding: 70px 7%; }
+}
+</style>
 </head>
+
 <body>
-  <h1>Amicale des élèves</h1>
+
+<header>
+  <div class="logo">
+    AMICALE
+    <span>SOURCE DES SCIENCES</span>
+  </div>
+
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#actualites">Actualités</a>
+    <a href="#activites">Activités</a>
+    <a href="#tournoi">Tournoi</a>
+    <a href="#suggestions">Suggestions</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero" id="accueil">
+  <small>ÉCOLE PRIVÉE SOURCE DES SCIENCES</small>
+  <h1>Ensemble, faisons vivre notre lycée.</h1>
+  <p>
+    Bienvenue sur le site officiel de l'Amicale des élèves.
+    Retrouvez nos actualités, nos projets, nos activités
+    et toutes les informations de la vie scolaire.
+  </p>
+  <a href="#activites" class="btn">Découvrir nos activités</a>
+</div>
+
+<section id="actualites">
+  <div class="section-title">
+    <small>RESTEZ INFORMÉS</small>
+    <h2>Actualités</h2>
+    <p>Les dernières nouvelles de notre Amicale.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="symbol">📰</div>
+      <h3>Nos actualités</h3>
+      <p>Retrouvez ici les annonces et les nouvelles importantes de l'Amicale.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">📢</div>
+      <h3>Nos annonces</h3>
+      <p>Les informations à connaître pour tous les élèves.</p>
+    </article>
+  </div>
+</section>
+
+<section id="activites" class="about">
+  <div class="section-title">
+    <small>LA VIE SCOLAIRE</small>
+    <h2>Nos activités</h2>
+    <p>Des projets, des rencontres et des moments à partager.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="symbol">📅</div>
+      <h3>Calendrier</h3>
+      <p>Consultez les dates de nos prochaines activités.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">🎉</div>
+      <h3>Événements</h3>
+      <p>Découvrez les événements organisés par l'Amicale.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">📸</div>
+      <h3>Galeries photos</h3>
+      <p>Revivez les meilleurs moments de nos activités.</p>
+    </article>
+  </div>
+</section>
+
+<section id="tournoi" class="tournament">
+  <div class="section-title">
+    <small>SPORT ET COMPÉTITION</small>
+    <h2>Le tournoi de l'Amicale</h2>
+  </div>
+  <p>
+    Retrouvez les équipes participantes, le calendrier des rencontres,
+    les résultats et le classement du tournoi.
+  </p>
+  <a href="#tournoi" class="btn">Découvrir le tournoi</a>
+</section>
+
+<section id="affiches">
+  <div class="section-title">
+    <small>DOCUMENTS</small>
+    <h2>Affiches et comptes rendus</h2>
+    <p>Consultez les affiches et les bilans de nos activités.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="symbol">🖼️</div>
+      <h3>Affiches</h3>
+      <p>Retrouvez les affiches officielles de nos événements.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">📄</div>
+      <h3>Comptes rendus</h3>
+      <p>Découvrez les bilans de nos projets et activités.</p>
+    </article>
+  </div>
+</section>
+
+<section id="suggestions" class="about">
+  <div class="section-title">
+    <small>VOTRE VOIX COMPTE</small>
+    <h2>Suggestions des élèves</h2>
+    <p>Une idée pour améliorer la vie de notre lycée ? Elle nous intéresse !</p>
+  </div>
+  <div class="card">
+    <h3>Proposez vos idées</h3>
+    <p>Un espace sera bientôt disponible pour envoyer vos suggestions directement à l'Amicale.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h3>Amicale des élèves</h3>
   <p>École privée Source des Sciences</p>
+  <p>Ensemble pour une vie scolaire meilleure.</p>
+  <p>© 2026 — Tous droits réservés</p>
+</footer>
+
 </body>
 </html>
